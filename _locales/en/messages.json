@@ -1,0 +1,174 @@
+{
+  "extensionName": {
+    "message": "Chrome Extension Boilerplate",
+    "description": "The name of the extension"
+  },
+  "extensionDescription": {
+    "message": "A comprehensive Chrome extension boilerplate for quick development",
+    "description": "The description of the extension"
+  },
+  "extensionTitle": {
+    "message": "Chrome Extension",
+    "description": "Extension title in header"
+  },
+  "extensionVersion": {
+    "message": "Boilerplate v1.0.0",
+    "description": "Extension version text"
+  },
+  "status": {
+    "message": "Extension Status",
+    "description": "Section title for status"
+  },
+  "statusActive": {
+    "message": "Active",
+    "description": "Active status text"
+  },
+  "statusInactive": {
+    "message": "Inactive",
+    "description": "Inactive status text"
+  },
+  "infoMessage": {
+    "message": "Click the button below to interact with the current page.",
+    "description": "Information message"
+  },
+  "quickActions": {
+    "message": "Quick Actions",
+    "description": "Section title for quick actions"
+  },
+  "runAction": {
+    "message": "Run Action",
+    "description": "Button text for running action"
+  },
+  "refreshSettings": {
+    "message": "Refresh Settings",
+    "description": "Button text for refreshing settings"
+  },
+  "settings": {
+    "message": "Settings",
+    "description": "Section title for settings"
+  },
+  "enableFeature": {
+    "message": "Enable Feature",
+    "description": "Toggle label for enabling feature"
+  },
+  "notifications": {
+    "message": "Notifications",
+    "description": "Toggle label for notifications"
+  },
+  "openSettings": {
+    "message": "Open Full Settings",
+    "description": "Link text for opening settings"
+  },
+  "optionsTitle": {
+    "message": "Extension Options",
+    "description": "Options page title"
+  },
+  "configureSettings": {
+    "message": "Configure your extension settings",
+    "description": "Options page subtitle"
+  },
+  "generalSettings": {
+    "message": "General Settings",
+    "description": "Section title for general settings"
+  },
+  "enableExtension": {
+    "message": "Enable Extension",
+    "description": "Toggle label for enabling extension"
+  },
+  "enableExtensionDesc": {
+    "message": "Enable or disable the extension functionality",
+    "description": "Description for enable extension toggle"
+  },
+  "desktopNotifications": {
+    "message": "Desktop Notifications",
+    "description": "Toggle label for desktop notifications"
+  },
+  "desktopNotificationsDesc": {
+    "message": "Receive notifications when events occur",
+    "description": "Description for desktop notifications toggle"
+  },
+  "appearance": {
+    "message": "Appearance",
+    "description": "Section title for appearance"
+  },
+  "theme": {
+    "message": "Theme",
+    "description": "Label for theme selection"
+  },
+  "customCss": {
+    "message": "Custom CSS",
+    "description": "Label for custom CSS"
+  },
+  "customCssPlaceholder": {
+    "message": "Enter custom CSS styles...",
+    "description": "Placeholder for custom CSS textarea"
+  },
+  "customCssDesc": {
+    "message": "Add custom styles to modify the extension appearance",
+    "description": "Description for custom CSS"
+  },
+  "advanced": {
+    "message": "Advanced",
+    "description": "Section title for advanced settings"
+  },
+  "apiEndpoint": {
+    "message": "API Endpoint",
+    "description": "Label for API endpoint"
+  },
+  "apiEndpointPlaceholder": {
+    "message": "https://api.example.com",
+    "description": "Placeholder for API endpoint input"
+  },
+  "apiEndpointDesc": {
+    "message": "Configure custom API endpoint for external services",
+    "description": "Description for API endpoint"
+  },
+  "debugMode": {
+    "message": "Debug Mode",
+    "description": "Toggle label for debug mode"
+  },
+  "debugModeDesc": {
+    "message": "Enable additional logging for debugging",
+    "description": "Description for debug mode toggle"
+  },
+  "resetDefaults": {
+    "message": "Reset to Defaults",
+    "description": "Button text for resetting to defaults"
+  },
+  "saveChanges": {
+    "message": "Save Changes",
+    "description": "Button text for saving changes"
+  },
+  "savedSuccess": {
+    "message": "Settings saved successfully!",
+    "description": "Success message when settings saved"
+  },
+  "errorOccurred": {
+    "message": "An error occurred while saving settings.",
+    "description": "Error message when save fails"
+  },
+  "lightTheme": {
+    "message": "Light",
+    "description": "Light theme option"
+  },
+  "darkTheme": {
+    "message": "Dark",
+    "description": "Dark theme option"
+  },
+  "systemTheme": {
+    "message": "System",
+    "description": "System theme option"
+  },
+  "language": {
+    "message": "Language",
+    "description": "Label for language selection"
+  },
+  "english": {
+    "message": "English",
+    "description": "English language option"
+  },
+  "chinese": {
+    "message": "中文",
+    "description": "Chinese language option"
+  }
+}

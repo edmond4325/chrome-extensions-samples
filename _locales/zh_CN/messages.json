@@ -1,0 +1,174 @@
+{
+  "extensionName": {
+    "message": "Chrome 扩展模板",
+    "description": "扩展名称"
+  },
+  "extensionDescription": {
+    "message": "一个用于快速开发的综合 Chrome 扩展模板",
+    "description": "扩展描述"
+  },
+  "extensionTitle": {
+    "message": "Chrome 扩展",
+    "description": "头部的扩展标题"
+  },
+  "extensionVersion": {
+    "message": "模板 v1.0.0",
+    "description": "扩展版本文本"
+  },
+  "status": {
+    "message": "扩展状态",
+    "description": "状态部分标题"
+  },
+  "statusActive": {
+    "message": "已激活",
+    "description": "激活状态文本"
+  },
+  "statusInactive": {
+    "message": "未激活",
+    "description": "未激活状态文本"
+  },
+  "infoMessage": {
+    "message": "点击下方按钮与当前页面交互。",
+    "description": "信息消息"
+  },
+  "quickActions": {
+    "message": "快速操作",
+    "description": "快速操作部分标题"
+  },
+  "runAction": {
+    "message": "运行操作",
+    "description": "运行操作按钮文本"
+  },
+  "refreshSettings": {
+    "message": "刷新设置",
+    "description": "刷新设置按钮文本"
+  },
+  "settings": {
+    "message": "设置",
+    "description": "设置部分标题"
+  },
+  "enableFeature": {
+    "message": "启用功能",
+    "description": "启用功能开关标签"
+  },
+  "notifications": {
+    "message": "通知",
+    "description": "通知开关标签"
+  },
+  "openSettings": {
+    "message": "打开完整设置",
+    "description": "打开设置链接文本"
+  },
+  "optionsTitle": {
+    "message": "扩展选项",
+    "description": "选项页面标题"
+  },
+  "configureSettings": {
+    "message": "配置您的扩展设置",
+    "description": "选项页面副标题"
+  },
+  "generalSettings": {
+    "message": "常规设置",
+    "description": "常规设置部分标题"
+  },
+  "enableExtension": {
+    "message": "启用扩展",
+    "description": "启用扩展开关标签"
+  },
+  "enableExtensionDesc": {
+    "message": "启用或禁用扩展功能",
+    "description": "启用扩展开关描述"
+  },
+  "desktopNotifications": {
+    "message": "桌面通知",
+    "description": "桌面通知开关标签"
+  },
+  "desktopNotificationsDesc": {
+    "message": "事件发生时接收通知",
+    "description": "桌面通知开关描述"
+  },
+  "appearance": {
+    "message": "外观",
+    "description": "外观部分标题"
+  },
+  "theme": {
+    "message": "主题",
+    "description": "主题选择标签"
+  },
+  "customCss": {
+    "message": "自定义 CSS",
+    "description": "自定义 CSS 标签"
+  },
+  "customCssPlaceholder": {
+    "message": "输入自定义 CSS 样式...",
+    "description": "自定义 CSS 文本框占位符"
+  },
+  "customCssDesc": {
+    "message": "添加自定义样式以修改扩展外观",
+    "description": "自定义 CSS 描述"
+  },
+  "advanced": {
+    "message": "高级",
+    "description": "高级设置部分标题"
+  },
+  "apiEndpoint": {
+    "message": "API 端点",
+    "description": "API 端点标签"
+  },
+  "apiEndpointPlaceholder": {
+    "message": "https://api.example.com",
+    "description": "API 端点输入框占位符"
+  },
+  "apiEndpointDesc": {
+    "message": "配置外部服务的自定义 API 端点",
+    "description": "API 端点描述"
+  },
+  "debugMode": {
+    "message": "调试模式",
+    "description": "调试模式开关标签"
+  },
+  "debugModeDesc": {
+    "message": "启用额外的调试日志",
+    "description": "调试模式开关描述"
+  },
+  "resetDefaults": {
+    "message": "重置为默认值",
+    "description": "重置按钮文本"
+  },
+  "saveChanges": {
+    "message": "保存更改",
+    "description": "保存按钮文本"
+  },
+  "savedSuccess": {
+    "message": "设置保存成功！",
+    "description": "保存成功消息"
+  },
+  "errorOccurred": {
+    "message": "保存设置时发生错误。",
+    "description": "保存失败错误消息"
+  },
+  "lightTheme": {
+    "message": "浅色",
+    "description": "浅色主题选项"
+  },
+  "darkTheme": {
+    "message": "深色",
+    "description": "深色主题选项"
+  },
+  "systemTheme": {
+    "message": "系统",
+    "description": "系统主题选项"
+  },
+  "language": {
+    "message": "语言",
+    "description": "语言选择标签"
+  },
+  "english": {
+    "message": "English",
+    "description": "英语选项"
+  },
+  "chinese": {
+    "message": "中文",
+    "description": "中文选项"
+  }
+}

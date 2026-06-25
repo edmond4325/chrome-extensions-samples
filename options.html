@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>__MSG_optionsTitle__</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: #f5f7fa;
+      min-height: 100vh;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 24px 32px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .header h1 {
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    .header p {
+      font-size: 14px;
+      opacity: 0.9;
+      margin-top: 4px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 32px auto;
+      padding: 0 16px;
+    }
+
+    .section {
+      background: white;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: 500;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    .form-group p {
+      font-size: 13px;
+      color: #666;
+      margin-top: 4px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    .toggle-switch {
+      position: relative;
+      display: inline-block;
+      width: 52px;
+      height: 28px;
+    }
+
+    .toggle-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .toggle-slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #ccc;
+      transition: 0.3s;
+      border-radius: 28px;
+    }
+
+    .toggle-slider:before {
+      position: absolute;
+      content: "";
+      height: 22px;
+      width: 22px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: 0.3s;
+      border-radius: 50%;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+
+    input:checked + .toggle-slider {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+
+    input:checked + .toggle-slider:before {
+      transform: translateX(24px);
+    }
+
+    .toggle-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .toggle-row:last-child {
+      border-bottom: none;
+    }
+
+    .toggle-label {
+      font-size: 14px;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .toggle-description {
+      font-size: 12px;
+      color: #666;
+      margin-top: 4px;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: #f0f0f0;
+      color: #333;
+      margin-left: 12px;
+    }
+
+    .btn-secondary:hover {
+      background: #e0e0e0;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: flex-end;
+      padding-top: 16px;
+      border-top: 1px solid #eee;
+    }
+
+    .status-message {
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      margin-bottom: 16px;
+      display: none;
+    }
+
+    .status-message.success {
+      background: #d4edda;
+      color: #155724;
+      display: block;
+    }
+
+    .status-message.error {
+      background: #f8d7da;
+      color: #721c24;
+      display: block;
+    }
+
+    .theme-preview {
+      display: flex;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .theme-option {
+      width: 80px;
+      height: 80px;
+      border-radius: 12px;
+      cursor: pointer;
+      border: 3px solid transparent;
+      transition: border-color 0.2s;
+    }
+
+    .theme-option:hover {
+      border-color: #667eea;
+    }
+
+    .theme-option.selected {
+      border-color: #667eea;
+    }
+
+    .theme-option.light {
+      background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+    }
+
+    .theme-option.dark {
+      background: linear-gradient(180deg, #2d3436 0%, #1e272e 100%);
+    }
+
+    .theme-option.system {
+      background: linear-gradient(90deg, #ffffff 0%, #2d3436 100%);
+    }
+
+    .language-selector {
+      display: flex;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .lang-option {
+      padding: 10px 20px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 14px;
+      background: white;
+    }
+
+    .lang-option:hover {
+      border-color: #667eea;
+    }
+
+    .lang-option.selected {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border-color: #667eea;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1 id="optionsTitle">Extension Options</h1>
+    <p id="configureSettings">Configure your extension settings</p>
+  </div>
+
+  <div class="container">
+    <div class="status-message" id="statusMessage"></div>
+
+    <div class="section">
+      <div class="section-title" id="generalSettingsTitle">General Settings</div>
+      
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-label" id="enableExtensionLabel">Enable Extension</div>
+          <div class="toggle-description" id="enableExtensionDesc">Enable or disable the extension functionality</div>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="enableToggle">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-label" id="desktopNotificationsLabel">Desktop Notifications</div>
+          <div class="toggle-description" id="desktopNotificationsDesc">Receive notifications when events occur</div>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="notificationsToggle">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title" id="appearanceTitle">Appearance</div>
+      
+      <div class="form-group">
+        <label id="themeLabel">Theme</label>
+        <div class="theme-preview">
+          <div class="theme-option light" data-theme="light" title="Light"></div>
+          <div class="theme-option dark" data-theme="dark" title="Dark"></div>
+          <div class="theme-option system" data-theme="system" title="System"></div>
+        </div>
+        <input type="hidden" id="themeValue" value="light">
+      </div>
+
+      <div class="form-group">
+        <label id="customCssLabel">Custom CSS</label>
+        <textarea class="form-control" id="customCss" rows="4" placeholder="Enter custom CSS styles..."></textarea>
+        <p id="customCssDesc">Add custom styles to modify the extension appearance</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title" id="languageSectionTitle">Language</div>
+      
+      <div class="form-group">
+        <label id="languageLabel">Language</label>
+        <div class="language-selector">
+          <div class="lang-option" data-lang="en">English</div>
+          <div class="lang-option" data-lang="zh_CN">中文</div>
+        </div>
+        <input type="hidden" id="languageValue" value="en">
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title" id="advancedTitle">Advanced</div>
+      
+      <div class="form-group">
+        <label id="apiEndpointLabel">API Endpoint</label>
+        <input type="text" class="form-control" id="apiEndpoint" placeholder="https://api.example.com">
+        <p id="apiEndpointDesc">Configure custom API endpoint for external services</p>
+      </div>
+
+      <div class="toggle-row">
+        <div>
+          <div class="toggle-label" id="debugModeLabel">Debug Mode</div>
+          <div class="toggle-description" id="debugModeDesc">Enable additional logging for debugging</div>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="debugToggle">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="btn-group">
+        <button class="btn btn-secondary" id="resetButton">Reset to Defaults</button>
+        <button class="btn btn-primary" id="saveButton">Save Changes</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
